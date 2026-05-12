@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Livros</title>
+
+    <style>
+
+        body{
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        header{
+            background-color: #4b2e83;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        h1{
+            margin: 0;
+        }
+
+        .catalogo{
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            padding: 40px;
+        }
+
+        .livro{
+            background-color: white;
+            width: 220px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0px 0px 12px rgba(0,0,0,0.2);
+            transition: 0.3s;
+        }
+
+        .livro:hover{
+            transform: scale(1.03);
+        }
+
+        .livro img{
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+        }
+
+        .info{
+            padding: 15px;
+            text-align: center;
+        }
+
+        .info h2{
+            font-size: 20px;
+            color: #4b2e83;
+        }
+
+        .preco{
+            color: green;
+            font-size: 22px;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .tempo{
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        .btn{
+            display: inline-block;
+            padding: 10px 18px;
+            background-color: #4b2e83;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .btn:hover{
+            background-color: #2d1b50;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <header>
+        <h1>📚 Catálogo de Aluguel</h1>
+        <p>Escolha seu próximo livro</p>
+    </header>
+
+    <div class="catalogo">
+
+        <div class="livro">
+            <img src="https://d1b6q258gtjyuy.cloudfront.net/Custom/Content/Products/31/94/3194_o-pequeno-principe-capa-azul_z5_638481876188045635.webp" alt="">
+            
+            <div class="info">
+                <h2>O Pequeno Príncipe</h2>
+
+                <p class="preco">R$ 9,90</p>
+
+                <p class="tempo">7 dias de aluguel</p>
+
+                <a href="pequeno-principe.html" class="btn">
+                    Alugar
+                </a>
+            </div>
+        </div>
+
+        <div class="livro">
+            <img src="https://m.media-amazon.com/images/I/91HHqVTAJQL.jpg" alt="">
+            
+            <div class="info">
+                <h2>Harry Potter e a Câmara Secreta</h2>
+
+                <p class="preco">R$ 7,90</p>
+
+                <p class="tempo">5 dias de aluguel</p>
+
+                <a href="#" class="btn">
+                    Alugar
+                </a>
+            </div>
+        </div>
+
+        <div class="livro">
+            <img src="https://m.media-amazon.com/images/I/81iqZ2HHD-L.jpg" alt="">
+            
+            <div class="info">
+                <h2>Harry Potter</h2>
+
+                <p class="preco">R$ 14,90</p>
+
+                <p class="tempo">10 dias de aluguel</p>
+
+                <a href="#" class="btn">
+                    Alugar
+                </a>
+            </div>
+        </div>
+
+        <div class="livro">
+            <img src="https://m.media-amazon.com/images/I/71aFt4+OTOL.jpg" alt="">
+            
+            <div class="info">
+                <h2>O Alquimista</h2>
+
+                <p class="preco">R$ 11,90</p>
+
+                <p class="tempo">7 dias de aluguel</p>
+
+                <a href="#" class="btn">
+                    Alugar
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
